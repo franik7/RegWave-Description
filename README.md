@@ -152,6 +152,8 @@ RegWave supports two complementary search modes.
 
 Smart Search combines meaning-based retrieval with keyword matching so users can find conceptually related items without losing obvious exact matches.
 
+The strongest candidates then get a second, closer read: a dedicated relevance model compares the search with each item and re-orders the top results, so the best answers appear first.
+
 Examples:
 
 - `money laundering`
@@ -305,7 +307,7 @@ RegWave is designed around several basic principles:
 - isolated public demo environment
 - auditable human review activity
 
-AI features rely on third-party model providers. Those providers process public regulatory text and, where a feature needs it, a team's relevance profile or a user's alert themes.
+AI features rely on third-party model providers. Those providers process public regulatory text and, where a feature needs it, a team's relevance profile, a user's alert themes, or the text of a search.
 
 RegWave does not publish unnecessary implementation details or claim security certifications it has not earned.
 
@@ -322,7 +324,7 @@ AI can:
 - classify
 - summarize
 - suggest relevance
-- help retrieve related material
+- help retrieve and rank related material
 - help identify duplicate publications
 
 AI does **not** make the institution's compliance decision.
