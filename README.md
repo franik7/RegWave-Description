@@ -176,6 +176,27 @@ Search works together with active Queue filters.
 
 ---
 
+## 💬 Ask RegWave
+
+Ask RegWave is a chat assistant built into the review interface. Users ask questions in plain English and get short answers drawn **only from RegWave's own articles**, with a link to every source it relies on.
+
+It handles three kinds of question:
+
+- **Lists and counts:** "What are the latest enforcement actions?" or "How many sanctions items were published in November?"
+- **Themes:** "What are regulators saying about tokenization?" This uses the same meaning-based retrieval and relevance re-ranking as Smart Search.
+- **Follow-ups:** "What is the second one about?" The assistant keeps the context of the current conversation.
+
+It is deliberately narrow:
+
+- If something is not in RegWave, or comes from a source RegWave does not monitor, it says so instead of guessing.
+- It does not invent articles, use outside knowledge, or answer unrelated questions.
+- It declines to advise on specific cases, such as whether something must be reported or filed.
+- It is available only to signed-in users, with a daily question limit per person.
+- Users are told not to enter customer, account or suspicious-activity information.
+- Questions and answers are kept for 7 days, then deleted automatically.
+
+---
+
 ## 🔁 Duplicate Detection
 
 The same regulatory action is often published by multiple agencies, and sometimes republished by the same agency.
@@ -307,7 +328,7 @@ RegWave is designed around several basic principles:
 - isolated public demo environment
 - auditable human review activity
 
-AI features rely on third-party model providers. Those providers process public regulatory text and, where a feature needs it, a team's relevance profile, a user's alert themes, or the text of a search.
+AI features rely on third-party model providers. Those providers process public regulatory text and, where a feature needs it, a team's relevance profile, a user's alert themes, the text of a search, or a question asked in Ask RegWave.
 
 RegWave does not publish unnecessary implementation details or claim security certifications it has not earned.
 
@@ -325,6 +346,7 @@ AI can:
 - summarize
 - suggest relevance
 - help retrieve and rank related material
+- answer questions about the corpus, with links to the sources
 - help identify duplicate publications
 
 AI does **not** make the institution's compliance decision.
@@ -358,6 +380,7 @@ Current functionality includes:
 - AFC topic tagging
 - institution-specific relevance suggestions
 - Smart and Exact search
+- Ask RegWave chat assistant, grounded in RegWave's articles
 - duplicate detection across and within agencies
 - review decisions and notes
 - alert digests
@@ -384,7 +407,7 @@ RegWave is a regulatory intelligence and workflow tool.
 
 It does not provide legal or regulatory advice, does not determine an institution's obligations, and does not replace review by qualified compliance or legal personnel.
 
-AI-generated categories, topic tags, summaries, and relevance suggestions can be wrong or incomplete, and coverage does not include every publication from every source.
+AI-generated categories, topic tags, summaries, relevance suggestions and chat answers can be wrong or incomplete, and coverage does not include every publication from every source.
 
 Users should verify material against the original regulatory source before relying on it.
 
