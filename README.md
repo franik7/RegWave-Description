@@ -178,12 +178,13 @@ Search works together with active Queue filters.
 
 ## 💬 Ask RegWave
 
-Ask RegWave is a chat assistant built into the review interface. Users ask questions in plain English and get short answers drawn **only from RegWave's own articles**, with a link to every source it relies on.
+Ask RegWave is a chat assistant built into the review interface. Users ask questions in plain English and get a short explanation drawn **only from RegWave's own articles**, followed by links to the articles it relies on.
 
-It handles three kinds of question:
+It handles four kinds of question:
 
 - **Lists and counts:** "What are the latest enforcement actions?" or "How many sanctions items were published in November?"
 - **Themes:** "What are regulators saying about tokenization?" This uses the same meaning-based retrieval and relevance re-ranking as Smart Search.
+- **Details:** "What did the regulator require in that enforcement action?" The assistant opens the article itself and answers from its text, not just the summary.
 - **Follow-ups:** "What is the second one about?" The assistant keeps the context of the current conversation.
 
 It is deliberately narrow:
