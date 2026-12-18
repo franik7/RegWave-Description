@@ -36,6 +36,8 @@ Instead of relying on regulator websites, inboxes, spreadsheets, and informal no
 
 Coverage includes regulatory updates, enforcement actions, speeches, guidance, announcements, and other developments relevant to U.S. financial-services compliance.
 
+Final and proposed rules are also collected in their official published form, so comment deadlines and effective dates appear alongside the summary. Each one is filed under the agency that issued it.
+
 New publications are collected once a day.
 
 Not every publication type from every source is covered.
@@ -374,7 +376,7 @@ RegWave is an actively developed product intended for financial-services complia
 
 Current functionality includes:
 
-- 11-source U.S. regulatory monitoring
+- daily U.S. regulatory monitoring, including the official text of final and proposed rules
 - unified review Queue
 - multi-team workspaces
 - AI classification and summarization
