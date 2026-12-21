@@ -70,6 +70,8 @@ Reviewers then make the final decision:
 
 The AI suggestion never becomes the institution's decision automatically.
 
+When a backlog builds up, a reviewer can choose to accept the suggestions for a filtered set of unreviewed items in one step. RegWave shows the counts and a preview first, records each decision under that reviewer's name marked as an accepted AI suggestion, and offers an immediate undo. Reviewing item by item remains the default.
+
 ---
 
 ## 🧠 AI-Assisted Classification
@@ -134,6 +136,7 @@ Reviewers can:
 - filter by shared status
 - search across the corpus
 - review AI relevance suggestions
+- accept suggestions in bulk for a filtered set of unreviewed items, with confirmation and undo
 - record triage decisions
 - add notes
 - reclassify categories (the original AI category is preserved)
